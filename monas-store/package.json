@@ -1,0 +1,23 @@
+{
+  "name": "monas-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mona's Store — متجر إلكتروني للإكسسوارات والهاند ميد في مصر، متصل بـ Stripe",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "keywords": ["ecommerce", "stripe", "egypt", "accessories", "handmade"],
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "stripe": "^17.5.0"
+  }
+}
